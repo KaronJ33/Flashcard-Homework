@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard App</title>
+     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>🃏 Flashcard App!</h1>
+    <p class="subtitle">Click the card to reveal the answer!</p>
+ 
+    <div class="card-container">
+        <div class="card" id="card" onclick="flipCard()">
+            <div class="front" id="front">Click to flip!</div>
+            <div class="back" id="back">Definition</div>
+        </div>
+    </div>
+ 
+    <div class="controls">
+        <button class="btn prev" onclick="prevCard()">⬅ Prev</button>
+        <span id="counter">1 / 1</span>
+        <button class="btn next" onclick="nextCard()">Next ➡</button>
+    </div>
+ 
+    <div class="add-card">
+        <h2>✏️ Add a New Card!</h2>
+        <input type="text" id="newTerm" placeholder="Enter term...">
+        <input type="text" id="newDefinition" placeholder="Enter definition...">
+        <button class="btn add" onclick="addCard()">➕ Add Card</button>
+    </div>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
